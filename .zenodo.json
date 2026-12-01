@@ -33,7 +33,7 @@
       "scheme": "doi"
     },
     {
-      "relation": "isPartOf",
+      "relation": "isSupplementTo",
       "identifier": "10.5281/zenodo.24665154",
       "resource_type": "presentation",
       "scheme": "doi"
