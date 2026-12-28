@@ -43,7 +43,7 @@ The methodology paper above describes the full workflow including multi-LLM cros
 
 ## How it was built
 
-Three LLMs (ChatGPT 5 Thinking, Gemini 2.5 Turbo, Claude Sonnet 4.5) independently produced v1 codebooks from the same two Längle sources. Each LLM then merged all three v1s into its own merged-v1. The MASTER is the result of an LLM jury vote (2/3 chose Claude's version). See [`docs/lineage_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md`](docs/lineage_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md).
+Three LLMs (ChatGPT 5 Thinking, Gemini 2.5 Turbo, Claude Sonnet 4.5) independently produced v1 codebooks from the same two Längle sources. Each LLM then merged all three v1s into its own merged-v1. The MASTER is the result of an LLM jury vote (3/3 chose Claude's version). See [`docs/lineage_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md`](docs/lineage_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md).
 
 ## How to cite
 
