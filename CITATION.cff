@@ -48,7 +48,7 @@ keywords:
   - "multi-LLM cross-validation"
   - "psychedelic-assisted therapy"
 references:
-  - type: dataset
+  - type: data
     title: "EA 4FM Codebook for LLM-Assisted Qualitative Analysis"
     authors:
       - family-names: "Nelson-Zutter"
