@@ -7,7 +7,9 @@ abstract: >-
   12 Fundamental Existential Prerequisites (12FEP) framework, designed for use
   with Large Language Models as a research instrument. Built by multi-LLM
   cross-validation against two primary Längle sources (2002, 2011b). Every code
-  traces to a verbatim quote with citation. Companion to the WCET4 (2026) paper
+  has a quotation from Längle with a citation. Of the 35 quotations, 20 are exact,
+  four are exact with words left out, and 11 are reworded or contain added wording
+  (see docs/quotation-check). Companion to the WCET4 (2026) paper
   "Do You Understand?! Best Practices using Artificial Intelligence in
   Research (and Life)." Methodological refinement of the predecessor EA 4FM
   Codebook (https://doi.org/10.5281/zenodo.20483207), which was built first
@@ -21,7 +23,7 @@ authors:
     email: "graham@aestra.ca"
     affiliation: "MSc student, Existential Analysis & Logotherapy, University of Salzburg, Austria"
     orcid: "https://orcid.org/0009-0003-9567-6512"
-version: "1.0"
+version: "1.0.5"
 date-released: "2026-06-06"  # WCET4 presentation date (Sat 6 Jun 2026, Denver, CO)
 license: "CC-BY-NC-ND-4.0"
 repository-code: "https://github.com/aestra-research/12fep-codebook"
@@ -63,17 +65,15 @@ references:
       simplifies that protocol (parallel start + cross-LLM merges + LLM jury
       vote, two primary Längle sources only) and decomposes the four
       Fundamental Motivations into 12 Existential Prerequisites.
-  - type: article
+  - type: conference-paper
     authors:
       - family-names: "Längle"
         given-names: "Alfried"
     year: 2002
-    title: "Die Grundmotivationen menschlicher Existenz als Wirkstruktur existenzanalytischer Psychotherapie"
-    journal: "Fundamenta Psychiatrica"
-    volume: 16
-    issue: 1
-    start: 27
-    end: 42
+    title: "Existential fundamental motivation"
+    conference:
+      name: "18th World Congress of Psychotherapy, Trondheim, Norway"
+    url: "https://laengle.info/userfile/doc/Trontheim-paper-16-8-02-corr-Chris-14-6-03.pdf"
   - type: article
     authors:
       - family-names: "Längle"
