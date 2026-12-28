@@ -12,7 +12,7 @@
       "claude-12fep-merged-v1.json",
       "gemini-12fep-merged-v1.json"
     ],
-    "verification_status": "All quotes verified against original Längle sources (2002, 2011)",
+    "verification_status": "Checked again in December 2026: of the 35 quotations, 20 are exact, 4 are exact with words left out, and 11 are reworded or contain added wording. See docs/quotation-check",
     "author": "Based exclusively on the works of Alfried Längle",
     "date_created": "2025",
     "theoretical_foundation": "Existential Analysis - Four Existential Fundamental Motivations (EFMs)",
@@ -1158,7 +1158,7 @@
     }
   },
   "verification_notes": {
-    "quote_accuracy": "All quotes have been verified against original Längle sources (2002, 2011)",
+    "quote_accuracy": "Checked again in December 2026: of the 35 quotations, 20 are exact, 4 are exact with words left out, and 11 are reworded or contain added wording. See docs/quotation-check",
     "minor_corrections": [
       "Changed 'delimitate' to 'demarcate' (correct term in source)",
       "Noted variations between 2002 and 2011 versions where applicable",

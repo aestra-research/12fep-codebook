@@ -5,7 +5,7 @@
 
 A structured codebook for scoring participant testimony against Längle's **12 Fundamental Existential Prerequisites (12FEP)** framework, designed for use with Large Language Models (LLMs) as a research instrument.
 
-Built by multi-LLM cross-validation against two primary Längle sources (2002, 2011b). Every code traces to a verbatim quote with citation. Designed to be downloaded, applied, extended, and forked.
+Built by multi-LLM cross-validation against two primary Längle sources (2002, 2011b). Every code has a quotation from Längle with a citation. Of the 35 quotations, 20 are exact, four are exact with words left out, and 11 are reworded or contain added wording (see [`docs/quotation-check_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md`](docs/quotation-check_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md)). Designed to be downloaded, applied, extended, and forked.
 
 ## What this codebook is
 
@@ -28,6 +28,7 @@ codebook/
   ├── 12fep-master_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json  the canonical MASTER (current)
   └── versions/          full development lineage (per-LLM, per-stage)
 docs/
+  ├── quotation-check_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md  the 35 Längle quotations compared with their sources
   └── lineage_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md         how each version was produced (multi-LLM build story)
 ```
 

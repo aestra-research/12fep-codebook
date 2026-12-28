@@ -10,9 +10,9 @@ The CC BY-NC-ND 4.0 license here covers **the codebook itself** — that is:
 - the version lineage and provenance documentation
 - the `instructions_for_llm` block
 
-It does **not** and **cannot** cover the embedded Längle source quotations. Those short verbatim excerpts from:
+It does **not** and **cannot** cover the embedded Längle source quotations. Those short excerpts, most of them verbatim (see `docs/quotation-check_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md`), from:
 
-- Längle, A. (2002). Die Grundmotivationen menschlicher Existenz als Wirkstruktur existenzanalytischer Psychotherapie. *Fundamenta Psychiatrica, 16*(1), 27–42.
+- Längle, A. (2002, August 16). *Existential fundamental motivation* [Paper presentation]. 18th World Congress of Psychotherapy, Trondheim, Norway.
 - Längle, A. (2011b). The Existential Fundamental Motivations Structuring the Motivational Process. In D. Leontiev (Ed.), *Motivation, Consciousness and Self-Regulation* (pp. 27–42). Nova Science Publishers.
 
 …remain under their **original publishers' copyright** and are reproduced here under academic fair use / right of quotation, in short excerpts, for the purpose of scholarly research methodology.

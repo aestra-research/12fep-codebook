@@ -92,7 +92,7 @@ Each LLM was asked (prompt P21) to evaluate all three merged-v2 codebooks and se
 
 3/3 unanimous → Claude's merged-v2 was promoted to **MASTER**.
 
-The MASTER is byte-identical to `codebook/versions/claude-12fep-merged-v2_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json`. The MASTER lives at `codebook/12fep-master_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json` as the canonical "use this one" pointer; the symmetric `versions/claude-12fep-merged-v2_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json` copy makes the 3×3 parallel structure (3 LLMs × 3 stages) visible in the `versions/` directory for provenance auditing.
+Up to v1.0.4, the MASTER was byte-identical to `codebook/versions/claude-12fep-merged-v2_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json`. In v1.0.5, only its two notes on quotation accuracy were corrected. The MASTER lives at `codebook/12fep-master_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json` as the canonical "use this one" pointer; the symmetric `versions/claude-12fep-merged-v2_GrahamNelsonZutter_CC-BY-NC-ND-4.0.json` copy makes the 3×3 parallel structure (3 LLMs × 3 stages) visible in the `versions/` directory for provenance auditing.
 
 ### Step 5 — Manual researcher review
 
@@ -101,6 +101,8 @@ The researcher (Graham Nelson-Zutter) manually verified:
 - Every quote in the MASTER traces back to a verifiable line in the Längle source PDFs.
 - Quotes that failed verification were moved to a `"Possible Hallucinations"` section (the **Quarantine** sub-pattern documented in the methodology paper).
 - The `instructions_for_llm` block was reviewed for correctness vs. Längle's intent.
+
+**Correction, December 2026 (v1.0.5):** a later check found that this review had missed some quotations. Of the 35, 20 are exact, four are exact with words left out, and 11 are reworded or contain added wording. See [`quotation-check_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md`](quotation-check_GrahamNelsonZutter_CC-BY-NC-ND-4.0.md).
 
 Date of MASTER promotion: \[fill in from `_MASTER_claude-12fep-merged-codebook-v2.json` mtime\].
 
